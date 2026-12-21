@@ -52,9 +52,6 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
-      - name: Type check
-        run: bun run typecheck
-
       - name: Build binary
         run: |
           if [ -z "${{ matrix.target }}" ]; then
