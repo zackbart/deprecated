@@ -23,7 +23,7 @@ which cleenup
 If not found, install it:
 
 ```bash
-brew install zackbart/tap/cleenup
+go build -o cleenup-cli ./cmd/cleenup/
 ```
 
 Also check if TruffleHog is available — optional but adds verified detection (confirms if a key is still live):

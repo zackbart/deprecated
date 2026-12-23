@@ -1,17 +1,4 @@
-<p align="center">
-  <a href="https://github.com/zackbart/seer">
-    <img src="https://shieldcn.dev/header/graph.svg?title=seer&subtitle=fast+minimal+TUI+file+browser+with+live+previews&logo=iterm2&mode=light&align=center&font=geist-mono&border=false" alt="seer">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/zackbart/seer/releases/latest">
-    <img src="https://shieldcn.dev/github/release/zackbart/seer.svg" alt="Latest release">
-  </a>
-  <a href="https://github.com/zackbart/seer/stargazers">
-    <img src="https://shieldcn.dev/github/stars/zackbart/seer.svg" alt="Stars">
-  </a>
-</p>
+# seer
 
 A fast, minimal TUI file browser with live previews - inspired by [Yazi](https://github.com/sxyazi/yazi).
 
@@ -40,24 +27,12 @@ Two panes: directory listing on the left, instant file preview on the right. Tha
 - Git status badges
 - Bounded async preview pipeline with LRU cache, tuned to keep navigation responsive on large files
 
-## Install
-
-### Homebrew
+## Build from source
 
 ```bash
-brew install zackbart/tap/seer
-```
-
-### From source
-
-Requires [Bun](https://bun.sh).
-
-```bash
-git clone https://github.com/zackbart/seer.git
-cd seer
 bun install
 bun run build
-# ./seer is now a standalone binary
+./seer
 ```
 
 ## Usage

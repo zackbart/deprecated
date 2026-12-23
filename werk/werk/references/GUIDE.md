@@ -203,7 +203,7 @@ werk epic unarchive ep-a1b2c3 --agent
 
 ## Setup
 
-Install: `brew install zackbart/tap/werk` or `curl -fsSL https://raw.githubusercontent.com/zackbart/werk/main/install.sh | sh`
+Install: build from source with `go build ./cmd/werk/`.
 
 Initialize at the repo root (or monorepo root):
 

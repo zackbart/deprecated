@@ -5,7 +5,7 @@ Scan Claude Code and Codex CLI session logs for leaked secrets and redact them i
 ## Install
 
 ```bash
-brew install zackbart/tap/cleenup
+go build -o cleenup-cli ./cmd/cleenup/
 ```
 
 Optional: install [TruffleHog](https://github.com/trufflesecurity/trufflehog) for verified secret detection (confirms if a key is still live):

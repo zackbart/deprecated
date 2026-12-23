@@ -8,35 +8,11 @@ Designed to give coding agents persistent memory across sessions without infrast
 
 Coding agents have a fixed context window. On long-horizon tasks they lose track of what was planned, what's done, what's blocked, and what's next. Werk solves this with a minimal, ownable footprint: a SQLite file in your repo and a CLI that enforces structure.
 
-## Install
-
-**Homebrew (macOS/Linux):**
+## Build from source
 
 ```bash
-brew install zackbart/tap/werk
+go build -o werk-cli ./cmd/werk/
 ```
-
-**Shell script:**
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/zackbart/werk/main/install.sh | sh
-```
-
-**Go:**
-
-```bash
-go install github.com/zackbart/werk/cmd/werk@latest
-```
-
-**From source:**
-
-```bash
-git clone https://github.com/zackbart/werk.git
-cd werk
-go build -o werk ./cmd/werk/
-```
-
-Or download a binary directly from [GitHub Releases](https://github.com/zackbart/werk/releases).
 
 ## Quick start
 
