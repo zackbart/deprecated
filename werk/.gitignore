@@ -1,0 +1,14 @@
+# Binary
+werk-bin
+
+# Werk data (the .werk/.gitignore handles WAL/SHM/lock/pid files)
+tasks.db
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
